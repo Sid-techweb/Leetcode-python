@@ -38,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2778-sum-of-squares-of-special-elements](https://github.com/Sid-techweb/Leetcode-python/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sid-techweb/Leetcode-python/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Sid-techweb/Leetcode-python/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Sid-techweb/Leetcode-python/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sid-techweb/Leetcode-python/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sid-techweb/Leetcode-python/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sid-techweb/Leetcode-python/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -282,6 +283,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2747-count-zero-request-servers](https://github.com/Sid-techweb/Leetcode-python/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sid-techweb/Leetcode-python/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Sid-techweb/Leetcode-python/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Sid-techweb/Leetcode-python/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sid-techweb/Leetcode-python/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sid-techweb/Leetcode-python/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sid-techweb/Leetcode-python/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -480,4 +482,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Sid-techweb/Leetcode-python/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Sid-techweb/Leetcode-python/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 <!---LeetCode Topics End-->
