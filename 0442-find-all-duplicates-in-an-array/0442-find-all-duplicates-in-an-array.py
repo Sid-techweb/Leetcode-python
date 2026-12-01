@@ -5,7 +5,6 @@ class Solution:
         for i in nums:
             dic[i]= dic.get(i,0)+1
         for i in dic:
-            if dic[i] >1:
+            if dic[i]!=1:
                 arr.append(i)
         return arr
-
