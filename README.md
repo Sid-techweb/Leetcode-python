@@ -71,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1401-circle-and-rectangle-overlapping](https://github.com/Sid-techweb/Leetcode-python/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sid-techweb/Leetcode-python/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Sid-techweb/Leetcode-python/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Sid-techweb/Leetcode-python/tree/main/1742-maximum-number-of-balls-in-a-box/) | Easy |
 | [2409-count-days-spent-together](https://github.com/Sid-techweb/Leetcode-python/tree/main/2409-count-days-spent-together/) | Easy |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sid-techweb/Leetcode-python/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/Sid-techweb/Leetcode-python/tree/main/3524-find-x-value-of-array-i/) | Medium |
@@ -289,6 +290,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1394-find-lucky-integer-in-an-array](https://github.com/Sid-techweb/Leetcode-python/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Sid-techweb/Leetcode-python/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sid-techweb/Leetcode-python/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Sid-techweb/Leetcode-python/tree/main/1742-maximum-number-of-balls-in-a-box/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Sid-techweb/Leetcode-python/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/Sid-techweb/Leetcode-python/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sid-techweb/Leetcode-python/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -498,6 +500,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Sid-techweb/Leetcode-python/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Sid-techweb/Leetcode-python/tree/main/1742-maximum-number-of-balls-in-a-box/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Sid-techweb/Leetcode-python/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Sid-techweb/Leetcode-python/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 ## Number Theory
