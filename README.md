@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0442-find-all-duplicates-in-an-array](https://github.com/Sid-techweb/Leetcode-python/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sid-techweb/Leetcode-python/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0835-image-overlap](https://github.com/Sid-techweb/Leetcode-python/tree/main/0835-image-overlap/) | Medium |
+| [0881-boats-to-save-people](https://github.com/Sid-techweb/Leetcode-python/tree/main/0881-boats-to-save-people/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sid-techweb/Leetcode-python/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Sid-techweb/Leetcode-python/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sid-techweb/Leetcode-python/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -252,6 +253,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Sid-techweb/Leetcode-python/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0134-gas-station](https://github.com/Sid-techweb/Leetcode-python/tree/main/0134-gas-station/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Sid-techweb/Leetcode-python/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0881-boats-to-save-people](https://github.com/Sid-techweb/Leetcode-python/tree/main/0881-boats-to-save-people/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sid-techweb/Leetcode-python/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Sid-techweb/Leetcode-python/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sid-techweb/Leetcode-python/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -277,6 +279,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0151-reverse-words-in-a-string](https://github.com/Sid-techweb/Leetcode-python/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sid-techweb/Leetcode-python/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/Sid-techweb/Leetcode-python/tree/main/0283-move-zeroes/) | Easy |
+| [0881-boats-to-save-people](https://github.com/Sid-techweb/Leetcode-python/tree/main/0881-boats-to-save-people/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sid-techweb/Leetcode-python/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sid-techweb/Leetcode-python/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 ## Hash Table
@@ -391,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0147-insertion-sort-list](https://github.com/Sid-techweb/Leetcode-python/tree/main/0147-insertion-sort-list/) | Medium |
 | [0148-sort-list](https://github.com/Sid-techweb/Leetcode-python/tree/main/0148-sort-list/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Sid-techweb/Leetcode-python/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
+| [0881-boats-to-save-people](https://github.com/Sid-techweb/Leetcode-python/tree/main/0881-boats-to-save-people/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/Sid-techweb/Leetcode-python/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Sid-techweb/Leetcode-python/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sid-techweb/Leetcode-python/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -538,4 +542,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/Sid-techweb/Leetcode-python/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+## Timsort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0881-boats-to-save-people](https://github.com/Sid-techweb/Leetcode-python/tree/main/0881-boats-to-save-people/) | Medium |
 <!---LeetCode Topics End-->
