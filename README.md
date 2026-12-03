@@ -486,6 +486,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Sid-techweb/Leetcode-python/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/Sid-techweb/Leetcode-python/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/Sid-techweb/Leetcode-python/tree/main/1068-product-sales-analysis-i/) | Easy |
+| [1280-students-and-examinations](https://github.com/Sid-techweb/Leetcode-python/tree/main/1280-students-and-examinations/) | Easy |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
