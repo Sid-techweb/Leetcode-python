@@ -205,6 +205,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/Sid-techweb/Leetcode-python/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Sid-techweb/Leetcode-python/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Sid-techweb/Leetcode-python/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/Sid-techweb/Leetcode-python/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Sid-techweb/Leetcode-python/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2409-count-days-spent-together](https://github.com/Sid-techweb/Leetcode-python/tree/main/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sid-techweb/Leetcode-python/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
