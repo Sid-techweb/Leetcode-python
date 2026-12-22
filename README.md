@@ -211,6 +211,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2409-count-days-spent-together](https://github.com/Sid-techweb/Leetcode-python/tree/main/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sid-techweb/Leetcode-python/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3498-reverse-degree-of-a-string](https://github.com/Sid-techweb/Leetcode-python/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sid-techweb/Leetcode-python/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Sid-techweb/Leetcode-python/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sid-techweb/Leetcode-python/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Sid-techweb/Leetcode-python/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
@@ -274,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sid-techweb/Leetcode-python/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sid-techweb/Leetcode-python/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3074-apple-redistribution-into-boxes](https://github.com/Sid-techweb/Leetcode-python/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sid-techweb/Leetcode-python/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Sid-techweb/Leetcode-python/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Sid-techweb/Leetcode-python/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sid-techweb/Leetcode-python/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -326,6 +328,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3005-count-elements-with-maximum-frequency](https://github.com/Sid-techweb/Leetcode-python/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sid-techweb/Leetcode-python/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sid-techweb/Leetcode-python/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sid-techweb/Leetcode-python/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sid-techweb/Leetcode-python/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
@@ -423,6 +426,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2747-count-zero-request-servers](https://github.com/Sid-techweb/Leetcode-python/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3074-apple-redistribution-into-boxes](https://github.com/Sid-techweb/Leetcode-python/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Sid-techweb/Leetcode-python/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sid-techweb/Leetcode-python/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sid-techweb/Leetcode-python/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Sid-techweb/Leetcode-python/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sid-techweb/Leetcode-python/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -540,6 +544,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Sid-techweb/Leetcode-python/tree/main/1742-maximum-number-of-balls-in-a-box/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Sid-techweb/Leetcode-python/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Sid-techweb/Leetcode-python/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sid-techweb/Leetcode-python/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
